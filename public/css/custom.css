@@ -1,0 +1,8 @@
+.stat-card {
+    border-left: 4px solid #ef4444;
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0,0,0,.10);
+}
