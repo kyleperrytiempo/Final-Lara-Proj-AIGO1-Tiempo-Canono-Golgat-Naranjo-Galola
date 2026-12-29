@@ -1,8 +1,68 @@
+/* ===== School Org Events Theme ===== */
+
+/* Page background */
+body {
+    background-color: #f1f5f9;
+}
+
+/* --- Top navigation: navy bar --- */
+nav.bg-white.border-b.border-gray-100,
+.bg-white.border-b.border-gray-100 {
+    background-color: #1e3a8a !important;
+    border-color: #1e3a8a !important;
+}
+nav .text-gray-500,
+nav .text-gray-700,
+nav .font-medium.text-gray-500,
+nav .font-medium.text-gray-700 {
+    color: #cbd5e1 !important;
+}
+nav .hover\:text-gray-700:hover,
+nav .hover\:border-gray-300:hover {
+    color: #ffffff !important;
+}
+nav a.border-indigo-400,
+nav span.border-indigo-400 {
+    color: #ffffff !important;
+    border-color: #f87171 !important;
+}
+nav .text-2xl {
+    color: #ffffff !important;
+}
+
+/* Page header bar */
+header.bg-white.shadow {
+    background-color: #ffffff !important;
+}
+
+/* --- Stat cards --- */
 .stat-card {
-    border-left: 4px solid #ef4444;
+    border-left: 4px solid #dc2626;
     transition: transform .15s ease, box-shadow .15s ease;
 }
 .stat-card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 10px 24px rgba(0,0,0,.10);
+    box-shadow: 0 10px 24px rgba(30, 58, 138, .15);
+}
+.stat-card .text-3xl {
+    color: #1e3a8a;
+}
+
+/* --- Buttons: navy --- */
+button[type="submit"].ms-3,
+a.inline-flex.items-center.px-4.py-2.bg-gray-800,
+.bg-gray-800.border-transparent {
+    background-color: #1e3a8a !important;
+}
+.bg-gray-800:hover {
+    background-color: #1d4ed8 !important;
+}
+
+/* --- Login/register card --- */
+.min-h-screen.flex.flex-col.sm\:justify-center.items-center.pt-6.sm\:pt-0.bg-gray-100 {
+    background-color: #1e3a8a !important;
+}
+.w-full.sm\:max-w-md.mt-6.px-6.py-4.bg-white.shadow-md.overflow-hidden.sm\:rounded-lg {
+    border-top: 5px solid #dc2626;
+    border-radius: 0.75rem;
 }

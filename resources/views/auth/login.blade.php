@@ -1,4 +1,6 @@
 <x-guest-layout>
+    <h1 class="text-2xl font-bold text-center text-gray-800 mt-2">Org Events</h1>
+    <p class="text-center text-sm text-gray-500">School Organization Events Management System</p>
     <!-- Session Status -->
     <x-auth-session-status class="mb-4" :status="session('status')" />
 
