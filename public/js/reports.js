@@ -1,8 +1,6 @@
 
 document.addEventListener("DOMContentLoaded", () => {
 
-    // GET HTML ELEMENTS
-
     const reportType = document.getElementById("reportType");
     const eventDate = document.getElementById("eventDate");
     const attendanceStatus = document.getElementById("attendanceStatus");
@@ -68,7 +66,6 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
 
-    // FORMAT CURRENCY
 
     function formatCurrency(amount) {
 
@@ -79,14 +76,11 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
 
-    // UPDATE SUMMARY CARDS
-
     function updateSummary(type, visibleRows) {
 
         totalRecords.textContent = visibleRows.length;
 
-
-        // EVENTS REPORT SUMMARY
+        // Event Report
 
         if (type === "events") {
 
@@ -118,7 +112,7 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
 
-        // ATTENDANCE REPORT SUMMARY
+        // ATTENDANCE REPORT 
 
         if (type === "attendance") {
 
@@ -142,7 +136,7 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
 
-        // EVALUATION REPORT SUMMARY
+        // EVALUATION REPORT 
 
         totalCaption.textContent = "Evaluations";
 
@@ -186,7 +180,6 @@ document.addEventListener("DOMContentLoaded", () => {
             new Date().toLocaleString("en-PH");
 
 
-        // SHOW STATUS FILTER ONLY FOR ATTENDANCE
 
         attendanceStatusGroup.hidden =
             type !== "attendance";
@@ -194,8 +187,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
         let visibleRows = [];
 
-
-        // LOOP THROUGH REPORT SECTIONS
 
         sections.forEach(section => {
 
@@ -268,8 +259,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
         noResults.hidden = visibleRows.length > 0;
 
-
-        // UPDATE SUMMARY
 
         updateSummary(type, visibleRows);
     }
