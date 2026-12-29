@@ -1,4 +1,3 @@
-
 <x-app-layout>
 
     <div class="reports-page">
@@ -7,7 +6,7 @@
 
         <div class="reports-layout">
 
-            <!-- LEFT SIDE: FILTERS -->
+            <!-- LEFT SIDE, REPORT FILTERS -->
             <aside class="report-panel filter-panel no-print">
 
                 <h2>Report Filtering</h2>
@@ -69,7 +68,7 @@
             </aside>
 
 
-            <!-- RIGHT SIDE: REPORT PREVIEW -->
+            <!-- RIGHT SIDE, PRINT REPORT PREVIEW -->
             <main class="report-panel preview-panel">
 
                 <div class="preview-toolbar no-print">
@@ -118,8 +117,6 @@
 
                     </div>
 
-
-                    <!-- SUMMARY CARDS -->
                     <div class="report-summary">
 
                         <div class="summary-card">
@@ -331,13 +328,11 @@
                     </div>
 
 
-                    <!-- NO RESULTS MESSAGE -->
+                    <!-- ERROR MESSAGE -->
                     <p class="no-results" id="noResults" hidden>
                         No records match the selected event date and filters.
                     </p>
 
-
-                    <!-- SIGNATURES -->
                     <footer class="report-signatures">
 
                         <div class="signature-line">
