@@ -18,7 +18,7 @@ class DatabaseSeeder extends Seeder
             UserSeeder::class,
             MemberSeeder::class,
             EventSeeder::class,
-            //EvaluationSeeder::class,
+            EvaluationSeeder::class,
         ]);
     }
 }

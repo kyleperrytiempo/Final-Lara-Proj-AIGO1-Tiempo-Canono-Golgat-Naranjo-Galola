@@ -5,8 +5,9 @@ use App\Http\Controllers\EventController;
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\MemberController;
 use App\Http\Controllers\ReportController;
-use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\EvaluationController;
+use Illuminate\Support\Facades\Route;
+
 
 Route::get('/', function () {
     if (auth()->check()) {
