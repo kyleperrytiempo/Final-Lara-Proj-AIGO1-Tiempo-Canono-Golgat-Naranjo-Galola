@@ -54,6 +54,11 @@ Route::middleware('auth')->group(function () {
 
     Route::put('password', [PasswordController::class, 'update'])->name('password.update');
 
+    Route::get('/evaluations/event/{event}', [EvaluationController::class, 'eventFeedback'])
+        ->name('evaluations.event');
+    
+    Route::resource('evaluations', EvaluationController::class);
+
     Route::post('logout', [AuthenticatedSessionController::class, 'destroy'])
         ->name('logout');
 });

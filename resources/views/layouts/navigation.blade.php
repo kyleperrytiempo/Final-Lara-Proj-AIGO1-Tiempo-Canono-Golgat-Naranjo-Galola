@@ -22,7 +22,9 @@
                          {{ __('Events') }}
                     </x-nav-link>
                     <x-responsive-nav-link :href="url('/attendances')" :active="request()->is('attendances*')">Attendance</x-responsive-nav-link>
-                    <x-responsive-nav-link :href="url('/evaluations')" :active="request()->is('evaluations*')">Evaluations</x-responsive-nav-link>
+                     <x-nav-link :href="route('evaluations.index')" :active="request()->routeIs('evaluations.*')">
+                        {{ __('Evaluations') }}
+                    </x-nav-link>
                     <x-nav-link :href="route('reports.index')" :active="request()->routeIs('reports*')">
                         {{ __('Reports') }}
                     </x-nav-link>
