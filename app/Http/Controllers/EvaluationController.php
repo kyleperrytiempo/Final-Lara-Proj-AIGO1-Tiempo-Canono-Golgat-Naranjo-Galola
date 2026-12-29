@@ -67,7 +67,7 @@ class EvaluationController extends Controller
 
     public function eventFeedback(Event $event)
     {
-        $evaluations = Evaluation::where('event_ID',$event->event_ID)->latest()->get();
+        $evaluations = Evaluation::where('event_ID',$event->event_id)->latest()->get();
         $ratings = $evaluations->flatMap(fn($item)=>collect(range(1,12))->map(fn($n)=>$item->{'q'.$n}));
         $averageRating = $ratings->isEmpty() ? '—' : number_format($ratings->avg(),2);
         return view('evaluations.event-feedback',compact('event','evaluations','averageRating'));
@@ -75,7 +75,7 @@ class EvaluationController extends Controller
 
     private function validatedData(Request $request): array
     {
-        $rules = ['event_ID'=>['required','exists:events,event_ID'],'respondent_name'=>['required','string','max:150'],'comments'=>['nullable','string','max:3000']];
+        $rules = ['event_ID'=>['required','exists:events,event_id'],'respondent_name'=>['required','string','max:150'],'comments'=>['nullable','string','max:3000']];
         for($i=1;$i<=12;$i++) $rules['q'.$i]=['required','integer','between:1,5'];
         return $request->validate($rules);
     }

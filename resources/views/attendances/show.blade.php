@@ -6,7 +6,7 @@
     <div class="py-8 max-w-2xl mx-auto sm:px-6 lg:px-8">
         <div class="bg-white dark:bg-gray-800 shadow rounded-lg p-6 text-sm text-gray-700 dark:text-gray-300 space-y-2">
             <p><span class="font-medium">Member:</span> {{ $attendance->member->fullname ?? '—' }}</p>
-            <p><span class="font-medium">Event:</span> {{ $attendance->event->evnt_name ?? '—' }}</p>
+            <p><span class="font-medium">Event:</span> {{ $attendance->event->title ?? '—' }}</p>
             <p><span class="font-medium">Date:</span> {{ $attendance->attd_date->format('M d, Y') }}</p>
             <p><span class="font-medium">Status:</span> {{ ucfirst($attendance->attd_status) }}</p>
         </div>

@@ -1,0 +1,50 @@
+/* Member 5 Event Evaluation styles; scoped to avoid affecting other modules. */
+.eval-container{width:90%;max-width:1100px;margin:36px auto;color:#252b3a;line-height:1.6}
+.eval-heading{margin-bottom:24px}.eval-heading h1{font-size:28px;color:#202b45;font-weight:700}
+.eval-heading p,.eval-container p{color:#707786}
+.eval-welcome,.eval-card{background:#fff;padding:28px;border-radius:10px;margin-bottom:24px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.eval-welcome{border-left:5px solid #6c63a8}
+.eval-welcome h2,.eval-card h2{color:#202b45;font-size:20px;font-weight:700;margin-bottom:8px}
+.eval-event{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 0;border-bottom:1px solid #e6e8ed;flex-wrap:wrap}
+.eval-event h3{font-weight:700;color:#27334e}
+.eval-event p{font-size:14px}
+.eval-btn{display:inline-block;background:#263653;color:#fff;text-decoration:none;border:0;border-radius:6px;padding:10px 17px;font-weight:700;font-size:14px;cursor:pointer}
+.eval-btn:hover{background:#3b4d70}
+.eval-btn-light{background:#eeeef7;color:#514b82}
+.eval-btn-light:hover{background:#deddf0}
+.eval-field{margin:18px 0}
+.eval-field label{display:block;font-weight:600;margin-bottom:6px}
+.eval-field input,
+.eval-field select,
+.eval-field textarea{width:100%;padding:10px;border:1px solid #d1d5db;border-radius:6px;background:white}
+.eval-field small,
+.eval-question small{color:#b91c1c}
+.eval-rating-guide{background:#f5f5fa;padding:16px;border-radius:6px;margin:22px 0}
+.eval-section-title{font-size:19px;color:#514b82;border-bottom:1px solid #e5e5ed;padding-bottom:9px;margin:30px 0 12px;font-weight:700}
+.eval-question{padding:17px 0;border-bottom:1px solid #eee}
+.eval-question legend{font-weight:600;margin-bottom:12px}
+.eval-ratings{display:flex;flex-wrap:wrap;gap:9px}
+.eval-ratings label{display:flex;align-items:center;gap:6px;padding:8px 10px;border:1px solid #dedfe7;border-radius:5px;font-size:13px}.eval-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.eval-table-wrap{overflow-x:auto}
+.eval-table{width:100%;border-collapse:collapse}
+.eval-table th,
+.eval-table td{text-align:left;padding:12px;border-bottom:1px solid #e5e7eb}
+.eval-table a,.eval-comment a{color:#514b82;text-decoration:underline}
+.eval-result-row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #eee}
+.eval-result-row strong{color:#514b82}
+.eval-summary{display:flex;gap:14px;flex-wrap:wrap}
+.eval-summary div{background:#f5f5fa;padding:18px;border-radius:8px;min-width:150px}
+.eval-summary strong,
+.eval-summary span{display:block}
+.eval-summary strong{font-size:25px;color:#514b82}
+.eval-comment{border-bottom:1px solid #eee;padding:16px 0}
+.eval-comment small{display:block;color:#777}
+.eval-alert{background:#dcfce7;color:#166534;padding:12px;border-radius:6px;margin-bottom:16px}
+.eval-pagination{margin-top:16px}@media(max-width:640px){.eval-container{width:94%;margin:20px auto}
+.eval-card,
+.eval-welcome{padding:18px}
+.eval-event{align-items:flex-start}
+.eval-result-row{display:block}
+.eval-result-row strong{display:block;margin-top:5px}}
+
+.eval-event>div{flex:1 1 260px;min-width:0}

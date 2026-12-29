@@ -22,7 +22,7 @@ class MemberController extends Controller
                       ->orWhere('contact', 'like', "%{$search}%");
                 });
             })
-            ->latest('member_ID')
+            ->latest('member_id')
             ->paginate(10)
             ->withQueryString();
 
@@ -65,7 +65,7 @@ class MemberController extends Controller
     {
         $validated = $request->validate([
             'fullname' => ['required', 'string', 'max:255'],
-            'email' => ['required', 'email', 'max:255', Rule::unique('members', 'email')->ignore($member->member_ID, 'member_ID')],
+            'email' => ['required', 'email', 'max:255', Rule::unique('members', 'email')->ignore($member->member_id, 'member_id')],
             'yr_lvl' => ['required', 'string', 'max:50'],
             'course' => ['required', 'string', 'max:100'],
             'contact' => ['required', 'string', 'max:50'],

@@ -49,7 +49,7 @@
                 datasets: [{
                     label: 'Attendance per month',
                     data: @json(array_values($monthlyData)),
-                    backgroundColor: '#ef4444',
+                    backgroundColor: '#4447ef',
                 }]
             },
             options: { scales: { y: { beginAtZero: true, ticks: { stepSize: 1 } } } }
@@ -67,16 +67,3 @@
         });
     </script>
 </x-app-layout>
-
-<script>
-    document.querySelectorAll('[data-count]').forEach(el => {
-        const target = +el.dataset.count;
-        let current = 0;
-        const step = Math.max(1, Math.ceil(target / 40));
-        const timer = setInterval(() => {
-            current += step;
-            if (current >= target) { current = target; clearInterval(timer); }
-            el.textContent = current;
-        }, 25);
-    });
-</script>

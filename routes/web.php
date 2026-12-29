@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\AttendanceController;
 use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\EventController;
 use App\Http\Controllers\ProfileController;
@@ -22,6 +23,12 @@ Route::get('/dashboard', [DashboardController::class, 'index'])
 
 Route::middleware('auth')->group(function () {
     Route::resource('events', EventController::class);
+    Route::resource('attendances', AttendanceController::class)->except('destroy');
+    Route::delete('/attendances/{attendance}', [AttendanceController::class, 'destroy'])
+        ->middleware('admin')->name('attendances.destroy');
+    Route::get('/evaluations/event/{event}', [EvaluationController::class, 'eventFeedback'])
+        ->name('evaluations.event');
+    Route::resource('evaluations', EvaluationController::class);
     Route::get('/events', [EventController::class, 'index'])->name('events.index');
     Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
     Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');

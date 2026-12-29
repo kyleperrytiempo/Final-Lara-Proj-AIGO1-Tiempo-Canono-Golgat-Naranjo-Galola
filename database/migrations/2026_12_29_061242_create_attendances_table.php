@@ -12,9 +12,9 @@ return new class extends Migration
    public function up(): void
 {
     Schema::create('attendances', function (Blueprint $table) {
-        $table->id();                                    // attd_ID
-        $table->foreignId('member_id')->constrained()->cascadeOnDelete();
-        $table->foreignId('event_id')->constrained()->cascadeOnDelete();
+        $table->id('att_ID');                                    // attd_ID
+        $table->unsignedBigInteger('event_id');
+        $table->unsignedBigInteger('member_id');
         $table->date('attd_date');
         $table->enum('attd_status', ['present', 'absent', 'late', 'excused'])->default('present');
         $table->timestamps();

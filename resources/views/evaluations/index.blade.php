@@ -7,7 +7,7 @@
         <section class="eval-welcome"><h2>Your Feedback Matters</h2><p>Your opinions and suggestions help the organization improve its activities and create better experiences for all members.</p></section>
         <section class="eval-card"><h2>Choose an Event to Evaluate</h2><p>Select an event from the Events module. Events shown here come directly from the shared events database.</p>
             @forelse($events as $event)
-                <div class="eval-event"><div><h3>{{ $event->title }}</h3><p>{{ \Illuminate\Support\Carbon::parse($event->event_date)->format('F d, Y') }} @if($event->location) · {{ $event->location }} @endif</p><p>{{ $event->description }}</p></div><a class="eval-btn" href="{{ route('evaluations.create', ['event_ID' => $event->event_ID]) }}">Evaluate Event</a><a class="eval-btn eval-btn-light" href="{{ route('evaluations.event', $event) }}">View Feedback</a></div>
+                <div class="eval-event"><div><h3>{{ $event->title }}</h3><p>{{ \Illuminate\Support\Carbon::parse($event->event_date)->format('F d, Y') }} @if($event->location) · {{ $event->location }} @endif</p><p>{{ $event->description }}</p></div><a class="eval-btn" href="{{ route('evaluations.create', ['event_ID' => $event->event_id]) }}">Evaluate Event</a><a class="eval-btn eval-btn-light" href="{{ route('evaluations.event', $event) }}">View Feedback</a></div>
             @empty <p>No events are available yet. Please check the Events page or ask an administrator to add an event.</p> @endforelse
             <div class="eval-pagination">{{ $events->links() }}</div>
         </section>

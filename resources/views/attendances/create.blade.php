@@ -13,7 +13,7 @@
                     <select name="member_id" class="w-full rounded-md border-gray-300 dark:bg-gray-900 dark:text-white">
                         <option value="">— Select a member —</option>
                         @foreach ($members as $member)
-                            <option value="{{ $member->id }}" {{ old('member_id') == $member->id ? 'selected' : '' }}>
+                            <option value="{{ $member->member_id }}" {{ old('member_id') == $member->member_id ? 'selected' : '' }}>
                                 {{ $member->fullname }} ({{ $member->course }})
                             </option>
                         @endforeach
@@ -26,8 +26,8 @@
                     <select name="event_id" class="w-full rounded-md border-gray-300 dark:bg-gray-900 dark:text-white">
                         <option value="">— Select an event —</option>
                         @foreach ($events as $event)
-                            <option value="{{ $event->id }}" {{ old('event_id') == $event->id ? 'selected' : '' }}>
-                                {{ $event->evnt_name }} — {{ \Carbon\Carbon::parse($event->event_date)->format('M d, Y') }}
+                            <option value="{{ $event->event_id }}" {{ old('event_id') == $event->event_id ? 'selected' : '' }}>
+                                {{ $event->title }} — {{ \Carbon\Carbon::parse($event->event_date)->format('M d, Y') }}
                             </option>
                         @endforeach
                     </select>

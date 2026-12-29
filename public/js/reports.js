@@ -229,7 +229,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 const matchesStatus =
                     type !== "attendance" ||
                     selectedStatus === "all" ||
-                    rowStatus === selectedStatus;
+                    rowStatus.toLowerCase() === selectedStatus.toLowerCase();
 
 
                 const shouldShow =

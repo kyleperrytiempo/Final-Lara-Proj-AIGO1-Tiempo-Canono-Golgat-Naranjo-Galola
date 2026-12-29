@@ -16,7 +16,7 @@
             <div class="bg-white shadow-sm sm:rounded-lg p-6 space-y-4">
                 <div>
                     <p class="text-xs font-medium text-gray-500 uppercase">Member ID</p>
-                    <p class="mt-1 text-sm text-gray-900">{{ $member->member_ID }}</p>
+                    <p class="mt-1 text-sm text-gray-900">{{ $member->member_id }}</p>
                 </div>
 
                 <div>

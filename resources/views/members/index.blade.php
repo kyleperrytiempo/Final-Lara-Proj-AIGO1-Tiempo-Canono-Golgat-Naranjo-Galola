@@ -60,8 +60,10 @@
                                 <td class="px-6 py-4 text-sm text-gray-600">{{ $member->course }}</td>
                                 <td class="px-6 py-4 text-sm text-gray-600">{{ $member->contact }}</td>
                                 <td class="px-6 py-4 text-sm text-right space-x-2 whitespace-nowrap">
-                                    <a href="{{ route('members.show', $member) }}" class="text-indigo-600 hover:underline">View</a>
-                                    <a href="{{ route('members.edit', $member) }}" class="text-amber-600 hover:underline">Edit</a>
+                                    <a href="{{ route('members.show', $member) }}" 
+                                        class="text-indigo-600 hover:underline">View</a>
+                                    <a href="{{ route('members.edit', $member) }}"
+                                        class="text-amber-600 hover:underline">Edit</a>
 
                                     <button type="button"
                                             onclick="openDeleteModal('{{ route('members.destroy', $member) }}', '{{ addslashes($member->fullname) }}')"

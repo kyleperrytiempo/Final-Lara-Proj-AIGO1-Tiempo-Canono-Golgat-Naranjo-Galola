@@ -2,14 +2,14 @@
 
 /* Page background */
 body {
-    background-color: #f1f5f9;
+    background-color: #cfe6fd;
 }
 
 /* --- Top navigation: navy bar --- */
 nav.bg-white.border-b.border-gray-100,
 .bg-white.border-b.border-gray-100 {
-    background-color: #1945be !important;
-    border-color: #1e3a8a !important;
+    background-color: #161b27 !important;
+    border-color: #3f61bd !important;
 }
 nav .text-gray-500,
 nav .text-gray-700,
@@ -37,7 +37,7 @@ header.bg-white.shadow {
 
 /* --- Stat cards --- */
 .stat-card {
-    border-left: 4px solid #dc2626;
+    border-left: 4px solid #2657dc;
     transition: transform .15s ease, box-shadow .15s ease;
 }
 .stat-card:hover {

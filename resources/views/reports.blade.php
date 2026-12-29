@@ -167,8 +167,8 @@
                                         data-event-date="{{ \Carbon\Carbon::parse($event->event_date)->format('Y-m-d') }}"
                                         data-funds="{{ $event->funds ?? 0 }}"
                                     >
-                                        <td>{{ $event->event_ID }}</td>
-                                        <td>{{ $event->evnt_name }}</td>
+                                        <td>{{ $event->event_id }}</td>
+                                        <td>{{ $event->title }}</td>
                                         <td>
                                             {{ \Carbon\Carbon::parse($event->event_date)->format('M d, Y') }}
                                         </td>
@@ -220,14 +220,14 @@
                                         data-attendance-status="{{ $attendance->attd_status }}"
                                     >
 
-                                        <td>{{ $attendance->attd_ID }}</td>
+                                        <td>{{ $attendance->att_ID }}</td>
 
                                         <td>
                                             {{ optional($attendance->member)->fullname }}
                                         </td>
 
                                         <td>
-                                            {{ optional($attendance->event)->evnt_name }}
+                                            {{ optional($attendance->event)->title }}
                                         </td>
 
                                         <td>
@@ -271,7 +271,7 @@
                             <thead>
                                 <tr>
                                     <th>Evaluation ID</th>
-                                    <th>Member</th>
+                                    <th>Respondent</th>
                                     <th>Event</th>
                                     <th>Event Date</th>
                                     <th>Rating</th>
@@ -287,14 +287,14 @@
                                         data-event-date="{{ optional($evaluation->event)->event_date ? \Carbon\Carbon::parse($evaluation->event->event_date)->format('Y-m-d') : '' }}"
                                     >
 
-                                        <td>{{ $evaluation->eval_ID }}</td>
+                                        <td>{{ $evaluation->evaluation_ID }}</td>
 
                                         <td>
-                                            {{ optional($evaluation->member)->fullname }}
+                                            {{ $evaluation->respondent_name }}
                                         </td>
 
                                         <td>
-                                            {{ optional($evaluation->event)->evnt_name }}
+                                            {{ optional($evaluation->event)->title }}
                                         </td>
 
                                         <td>
@@ -303,12 +303,10 @@
                                                 : '—' }}
                                         </td>
 
-                                        <td>{{ $evaluation->rating }}</td>
+                                        <td>{{ number_format(collect(range(1, 12))->avg(fn ($n) => $evaluation->{'q'.$n}), 2) }}</td>
 
                                         <td>
-                                            {{ $evaluation->eval_date
-                                                ? \Carbon\Carbon::parse($evaluation->eval_date)->format('M d, Y')
-                                                : '—' }}
+                                            {{ $evaluation->created_at?->format('M d, Y') ?? '—' }}
                                         </td>
 
                                     </tr>

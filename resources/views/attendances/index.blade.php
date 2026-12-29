@@ -1,6 +1,6 @@
 <x-app-layout>
     <x-slot name="header">
-        <h2 class="font-semibold text-xl text-gray-800 dark:text-gray-200 leading-tight">{{ __('Attendance') }}</h2>
+        <h2 class="font-semibold text-xl text-black-800 dark:text-black-200 leading-tight">{{ __('Attendance') }}</h2>
     </x-slot>
 
     <div class="py-8 max-w-6xl mx-auto sm:px-6 lg:px-8">
@@ -11,15 +11,15 @@
         <div class="flex justify-between items-center mb-4">
             <form method="GET" action="{{ route('attendances.index') }}" class="flex gap-2">
                 <input type="text" name="search" value="{{ $search }}" placeholder="Search member or event..."
-                       class="rounded-md border-gray-300 dark:bg-gray-800 dark:text-white text-sm">
-                <button class="bg-gray-600 text-white px-3 py-2 rounded-md text-sm">Search</button>
+                       class="rounded-md border-gray-300 dark:bg-gray-500 dark:text-white text-sm">
+                <button class="bg-blue-600 text-white px-3 py-2 rounded-md text-sm">Search</button>
             </form>
             <a href="{{ route('attendances.create') }}" class="bg-blue-600 text-white px-4 py-2 rounded-md text-sm hover:bg-blue-700">+ Add Attendance</a>
         </div>
 
-        <div class="bg-white dark:bg-gray-800 shadow rounded-lg overflow-hidden">
+        <div class="bg-gray-300 shadow rounded-lg overflow-hidden">
             <table class="w-full text-sm">
-                <thead class="bg-gray-100 dark:bg-gray-700 text-left">
+                <thead class="bg-gray-500 dark:bg-gray-400 text-left">
                     <tr>
                         <th class="px-4 py-3">Member</th>
                         <th class="px-4 py-3">Event</th>
@@ -32,7 +32,7 @@
                     @forelse ($attendances as $attendance)
                         <tr class="border-t dark:border-gray-700">
                             <td class="px-4 py-3 font-medium">{{ $attendance->member->fullname ?? '—' }}</td>
-                            <td class="px-4 py-3">{{ $attendance->event->evnt_name ?? '—' }}</td>
+                            <td class="px-4 py-3">{{ $attendance->event->title ?? '—' }}</td>
                             <td class="px-4 py-3">{{ $attendance->attd_date->format('M d, Y') }}</td>
                             <td class="px-4 py-3">
                                 <span class="px-2 py-1 rounded text-xs text-white
@@ -47,7 +47,7 @@
                                 <a href="{{ route('attendances.show', $attendance) }}" class="text-blue-600 hover:underline">View</a>
                                 <a href="{{ route('attendances.edit', $attendance) }}" class="text-yellow-600 hover:underline">Edit</a>
                                 @if (auth()->user()->role === 'admin')
-                                    <button onclick="openDeleteModal({{ $attendance->id }}, '{{ $attendance->member->fullname ?? 'record' }}')"
+                                    <button onclick="openDeleteModal({{ $attendance->att_ID }}, {{ \Illuminate\Support\Js::from($attendance->member->fullname ?? 'record') }})"
                                             class="text-red-600 hover:underline">Delete</button>
                                 @endif
                             </td>

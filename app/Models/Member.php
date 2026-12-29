@@ -10,7 +10,7 @@ class Member extends Model
 {
     use HasFactory;
 
-    protected $primaryKey = 'member_ID';
+    protected $primaryKey = 'member_id';
 
     protected $fillable = [
         'fullname',
@@ -22,11 +22,6 @@ class Member extends Model
 
     public function attendances(): HasMany
     {
-        return $this->hasMany(Attendance::class, 'member_ID', 'member_ID');
-    }
-
-    public function evaluations(): HasMany
-    {
-        return $this->hasMany(Evaluation::class, 'member_ID', 'member_ID');
+        return $this->hasMany(Attendance::class, 'member_id', 'member_id');
     }
 }
