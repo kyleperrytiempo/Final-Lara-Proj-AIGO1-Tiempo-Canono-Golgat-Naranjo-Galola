@@ -18,10 +18,6 @@ class Evaluation extends Model
         'q7', 'q8', 'q9', 'q10', 'q11', 'q12', 'comments',
     ];
 
-    public function member()
-    {
-        return $this->belongsTo(Member::class, 'member_ID', 'member_ID');
-    }
 
     public function event(): BelongsTo
     {
