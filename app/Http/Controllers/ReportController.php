@@ -11,8 +11,8 @@ class ReportController extends Controller
 {
     public function index(){
         $events = Event::all();
-        $attendaces = Attendance::with(['member', 'event'])->get();
-        $evaluations = Evaluation::with(['member', 'event'])->get();
+        $attendances = Attendance::with(['member', 'event'])->get();
+        $evaluations = Evaluation::with(['event'])->get();
         return view('reports', compact(
                 'events',
                 'attendances',
