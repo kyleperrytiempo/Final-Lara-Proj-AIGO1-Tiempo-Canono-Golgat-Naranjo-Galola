@@ -24,6 +24,7 @@ class DatabaseSeeder extends Seeder
 
         $this->call([
             MemberSeeder::class,
+            EventSeeder::class,
         ]);
     }
 }
