@@ -241,8 +241,6 @@ SchoolOrgEvents/
 ├── package.json
 └── README.md
 
-Note: The structure above is a simplified overview. Actual filenames may differ depending on the completed modules.
-
 Version Control and Collaboration
 
 Git and GitHub are used to manage project development among the five members.
