@@ -19,7 +19,7 @@
                         :href="route('attendances.index')"
                         :active="request()->routeIs('attendances.*')">
 
-                        <!-- Attendance -->
+                            Attendance
 
                     </x-nav-link>
                 </div>
