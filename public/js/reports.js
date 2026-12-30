@@ -95,19 +95,6 @@ document.addEventListener("DOMContentLoaded", () => {
             summarySecond.textContent = locations.size;
             summarySecondCaption.textContent = "Locations";
 
-            const totalFunds = visibleRows.reduce(
-                (total, row) => {
-                    return total +
-                        Number(row.dataset.funds || 0);
-                },
-                0
-            );
-
-            summaryThird.textContent =
-                formatCurrency(totalFunds);
-
-            summaryThirdCaption.textContent = "Total Funds";
-
             return;
         }
 

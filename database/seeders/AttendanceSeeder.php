@@ -17,7 +17,7 @@ class AttendanceSeeder extends Seeder
         foreach ($events as $event) {
             foreach ($members as $member) {
                 Attendance::create([
-                    'event_id'   => $event->event_id,
+                    'event_id'   => $event->event_ID,
                     'member_id'  => $member->member_id,
                     'attd_date'  => $event->event_date,
                     'attd_status'=> fake()->randomElement(['present', 'present', 'present', 'absent', 'late', 'excused']),

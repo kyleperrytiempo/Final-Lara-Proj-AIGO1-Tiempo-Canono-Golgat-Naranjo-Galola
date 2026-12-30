@@ -12,7 +12,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('events', function (Blueprint $table) {
-            $table->id('event_id'); // match your ERD primary key name
+            $table->id('event_ID'); // match your ERD primary key name
             $table->string('title');
             $table->text('description')->nullable();
             $table->date('event_date');

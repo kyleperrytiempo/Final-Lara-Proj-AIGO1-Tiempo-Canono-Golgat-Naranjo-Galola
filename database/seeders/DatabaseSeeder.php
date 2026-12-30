@@ -19,8 +19,9 @@ class DatabaseSeeder extends Seeder
             UserSeeder::class,
             MemberSeeder::class,
             EventSeeder::class,
-            EvaluationSeeder::class,
-            AttendanceSeeder::class
+            AttendanceSeeder::class,
+            EvaluationSeeder::class
+            
         ]);
     }
 }

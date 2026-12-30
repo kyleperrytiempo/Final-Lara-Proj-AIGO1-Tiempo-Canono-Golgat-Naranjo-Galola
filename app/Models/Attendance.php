@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Attendance extends Model
 {
-    protected $primaryKey = 'att_ID';
+    protected $primaryKey = 'attd_ID';
 
     protected $fillable = [
         'event_id',
@@ -27,6 +27,6 @@ class Attendance extends Model
 
     public function event(): BelongsTo
     {
-        return $this->belongsTo(Event::class, 'event_id', 'event_id');
+        return $this->belongsTo(Event::class, 'event_ID', 'event_ID');
     }
 }

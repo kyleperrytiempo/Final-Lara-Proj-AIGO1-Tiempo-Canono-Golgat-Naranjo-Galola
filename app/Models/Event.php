@@ -10,7 +10,7 @@ class Event extends Model
 {
     use HasFactory;
 
-    protected $primaryKey = 'event_id';
+    protected $primaryKey = 'event_ID';
 
     protected $fillable = [
         'title',
@@ -21,11 +21,11 @@ class Event extends Model
 
     public function attendances(): HasMany
     {
-        return $this->hasMany(Attendance::class, 'event_id', 'event_id');
+        return $this->hasMany(Attendance::class, 'event_ID', 'event_ID');
     }
 
     public function evaluations(): HasMany
     {
-        return $this->hasMany(Evaluation::class, 'event_ID', 'event_id');
+        return $this->hasMany(Evaluation::class, 'event_ID', 'event_ID');
     }
 }

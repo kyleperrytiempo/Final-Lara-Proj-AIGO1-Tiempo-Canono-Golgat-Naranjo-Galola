@@ -20,6 +20,6 @@ class Evaluation extends Model
 
     public function event(): BelongsTo
     {
-        return $this->belongsTo(Event::class, 'event_ID', 'event_id');
+        return $this->belongsTo(Event::class, 'event_ID', 'event_ID');
     }
 }

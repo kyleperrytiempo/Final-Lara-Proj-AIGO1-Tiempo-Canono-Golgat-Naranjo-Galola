@@ -5,7 +5,7 @@
     <section class="eval-card">
         @if($events->isEmpty())<p>No events are currently available.</p>@else
         <form method="POST" action="{{ route('evaluations.store') }}">@csrf
-            <div class="eval-field"><label for="event_ID">Select Event</label><select id="event_ID" name="event_ID" required><option value="">Choose an event</option>@foreach($events as $event)<option value="{{ $event->event_id }}" @selected(old('event_ID', request('event_ID')) == $event->event_id)>{{ $event->title }} — {{ \Illuminate\Support\Carbon::parse($event->event_date)->format('M d, Y') }}</option>@endforeach</select>@error('event_ID')<small>{{ $message }}</small>@enderror</div>
+            <div class="eval-field"><label for="event_ID">Select Event</label><select id="event_ID" name="event_ID" required><option value="">Choose an event</option>@foreach($events as $event)<option value="{{ $event->event_ID }}" @selected(old('event_ID', request('event_ID')) == $event->event_id)>{{ $event->title }} — {{ \Illuminate\Support\Carbon::parse($event->event_date)->format('M d, Y') }}</option>@endforeach</select>@error('event_ID')<small>{{ $message }}</small>@enderror</div>
             <div class="eval-field"><label for="respondent_name">Your Name</label><input id="respondent_name" name="respondent_name" value="{{ old('respondent_name') }}" maxlength="150" required placeholder="Enter your name">@error('respondent_name')<small>{{ $message }}</small>@enderror</div>
             <div class="eval-rating-guide"><strong>Rating Scale</strong><p>5 – Very Satisfied · 4 – Satisfied · 3 – Neutral · 2 – Dissatisfied · 1 – Very Dissatisfied</p></div>
             @php($ratingLabels = [5=>'Very Satisfied',4=>'Satisfied',3=>'Neutral',2=>'Dissatisfied',1=>'Very Dissatisfied'])
