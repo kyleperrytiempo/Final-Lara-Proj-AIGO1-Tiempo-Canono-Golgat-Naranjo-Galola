@@ -10,7 +10,7 @@ class Attendance extends Model
     protected $primaryKey = 'attd_ID';
 
     protected $fillable = [
-        'event_id',
+        'event_ID',
         'member_id',
         'attd_date',
         'attd_status',

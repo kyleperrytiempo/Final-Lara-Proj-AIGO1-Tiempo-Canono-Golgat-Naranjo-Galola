@@ -47,7 +47,7 @@
                                 <a href="{{ route('attendances.show', $attendance) }}" class="text-blue-600 hover:underline">View</a>
                                 <a href="{{ route('attendances.edit', $attendance) }}" class="text-yellow-600 hover:underline">Edit</a>
                                 @if (auth()->user()->role === 'admin')
-                                    <button onclick="openDeleteModal({{ $attendance->att_ID }}, {{ \Illuminate\Support\Js::from($attendance->member->fullname ?? 'record') }})"
+                                    <button onclick="openDeleteModal({{ $attendance->attd_ID }}, {{ \Illuminate\Support\Js::from($attendance->member->fullname ?? 'record') }})"
                                             class="text-red-600 hover:underline">Delete</button>
                                 @endif
                             </td>

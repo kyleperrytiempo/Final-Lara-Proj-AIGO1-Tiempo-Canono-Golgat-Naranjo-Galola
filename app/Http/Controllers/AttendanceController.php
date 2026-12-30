@@ -75,7 +75,7 @@ class AttendanceController extends Controller
     {
         return $request->validate([
             'member_id' => ['required', 'exists:members,member_id'],
-            'event_id' => ['required', 'exists:events,event_id'],
+            'event_ID' => ['required', 'exists:events,event_ID'],
             'attd_date' => ['required', 'date'],
             'attd_status' => ['required', 'in:present,absent,late,excused'],
         ]);

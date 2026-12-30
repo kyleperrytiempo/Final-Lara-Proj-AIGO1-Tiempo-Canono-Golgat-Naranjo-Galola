@@ -24,15 +24,15 @@
 
                 <div class="mb-4">
                     <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Event *</label>
-                    <select name="event_id" class="w-full rounded-md border-gray-300 dark:bg-gray-900 dark:text-white">
+                    <select name="event_ID" class="w-full rounded-md border-gray-300 dark:bg-gray-900 dark:text-white">
                         <option value="">— Select an event —</option>
                         @foreach ($events as $event)
-                            <option value="{{ $event->event_id }}" {{ old('event_id', $attendance->event_id) == $event->event_id ? 'selected' : '' }}>
+                            <option value="{{ $event->event_ID }}" {{ old('event_ID', $attendance->event_ID) == $event->event_ID ? 'selected' : '' }}>
                                 {{ $event->title }} — {{ \Carbon\Carbon::parse($event->event_date)->format('M d, Y') }}
                             </option>
                         @endforeach
                     </select>
-                    @error('event_id') <p class="text-red-600 text-sm mt-1">{{ $message }}</p> @enderror
+                    @error('event_ID') <p class="text-red-600 text-sm mt-1">{{ $message }}</p> @enderror
                 </div>
 
                 <div class="grid grid-cols-2 gap-4 mb-4">
