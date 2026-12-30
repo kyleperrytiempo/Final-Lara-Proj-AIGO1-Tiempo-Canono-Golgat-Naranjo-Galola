@@ -34,7 +34,7 @@ Follow these steps to run the project locally:
 **ERD and screenshots link:**
 (https://drive.google.com/drive/folders/1jKii1zF3agrntGkRi3Ay9mxQP-TmZw5T?usp=sharing)
 
-**ACCOUNTS: **
+**ACCOUNTS:**
 
 email: admin@example.com
 password: password
