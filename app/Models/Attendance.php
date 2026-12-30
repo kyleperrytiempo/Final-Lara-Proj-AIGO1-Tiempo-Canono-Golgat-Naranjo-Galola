@@ -3,7 +3,6 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
-use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Attendance extends Model
 {
@@ -20,13 +19,21 @@ class Attendance extends Model
         'attd_date' => 'date',
     ];
 
-    public function member(): BelongsTo
+    public function member()
     {
-        return $this->belongsTo(Member::class, 'member_ID', 'member_ID');
+        return $this->belongsTo(
+            Member::class,
+            'member_ID',
+            'member_ID'
+        );
     }
 
-    public function event(): BelongsTo
+    public function event()
     {
-        return $this->belongsTo(Event::class, 'event_ID', 'event_ID');
+        return $this->belongsTo(
+            Event::class,
+            'event_ID',
+            'event_ID'
+        );
     }
 }
