@@ -2,7 +2,7 @@
 
 The School Organization Events Management System is a web-based application developed using Laravel, PHP, and MySQL. It aims to help school organizations efficiently manage their members, events, attendance records, and other organizational activities.
 
-The system provides a centralized platform where authorized users can manage information, monitor event participation, and maintain organized records.
+The system provides a centralized platform where authorized users can manage information, monitor event participation, maintain organized records, and generate and print out report/s.
 
 School Org Events Information Management System
 
@@ -52,5 +52,5 @@ password: password
 1. Member 1: Kyle Perry A. Tiempo – Dashboard and System Integration
 2. Member 2: Kathleen Grace Canono– Member and Event Management
 3. Member 3: John Matthew S. Golgat – Attendance Management
-4. Member 4: Daphnie Thalia Naranjo – Evaluation Management
-5. Member 5 Name:  Herly Heart Galola – Authentication and User Management
+4. Member 4: Daphnie Thalia Naranjo – Reports Module
+5. Member 5 Name:  Herly Heart Galola – Evaluation Management 
